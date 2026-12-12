@@ -1,0 +1,14 @@
+{
+  "project": "build/make",
+  "upstream": "https://github.com/LineageOS/android_build.git",
+  "upstream_commit": "ec4184bcd771e59d3d108115507587444697be38",
+  "preview2_source_tree": "fda06cdcc27d99d642978d0c1f889e919a4b035f",
+  "patch_sha256": "8c58af14c09af3edfcfcbbd8a0ce0fdb7dc11df072db64cf4ae48d1f34001424",
+  "source_bundle_series": [
+    "patches/checkout/build__make.patch"
+  ],
+  "prepared_import_commits": [
+    "7ff4d77d66420582a49b74373f76c8112d53b364"
+  ],
+  "patch_attribution": "AOSP, LineageOS, and the SM-T560 Preview 2 port contributors"
+}
